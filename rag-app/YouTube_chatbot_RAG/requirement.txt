@@ -1,0 +1,12 @@
+youtube-transcript-api
+langchain
+langchain-community
+langchain-huggingface
+huggingface_hub
+langchain-chroma
+langchain-experiment
+chromadb
+tiktoken
+faiss-cpu
+pypdf
+python-dotenv
